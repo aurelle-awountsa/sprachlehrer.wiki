@@ -1,22 +1,19 @@
 # Architecture 
+![serveur](https://github.com/aurelle-awountsa/sprachlehrer/commit/c65e5f520fd11002d30d693297bd459690b43d93#diff-e73cbea8161135cc80ff611dabdcd95924f6facdda29958c39df61d8b291482d)
 
-[Schéma représentant l'architecture de l'application Web]
-
-[Explication textuelle du schéma]
+Le schéma ci-dessus représente la structure des fichiers du backend de ce projet
 
 # Backend
 
-**[Technologie choisie]**
+NodeJS(Express)
 
-1. Justification du choix 
+Mon choix c’est porté sur Node.js pour plusieurs raisons :
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
-
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+- Faire du full stack javascript (frontend et backend).
+- Prise en main rapide pour une équipe ayant des connaissances en Javascript.
+- Bonnes performances grâce à l’utilisation de l’engine V8 de Javascript Engine.
+- Intégration simple avec une variété d’outils utiles.
+- Plusieurs packages au sein de la communauté permettent de réduire la charge de travail.
 
 2. Organisation du code
 
