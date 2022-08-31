@@ -1,5 +1,5 @@
 # Architecture 
-![serveur](https://github.com/aurelle-awountsa/sprachlehrer/commit/c65e5f520fd11002d30d693297bd459690b43d93#diff-e73cbea8161135cc80ff611dabdcd95924f6facdda29958c39df61d8b291482d)
+![serveur](https://github.com/aurelle-awountsa/sprachlehrer/blob/main/client.png)
 
 Le schéma ci-dessus représente la structure des fichiers du backend de ce projet
 
