@@ -1,18 +1,12 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
-
-## Membres du groupe
-
-Nom | Pseudo Github | US décrite | US implémentée 
---- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
-
 
 ## Description du projet
+  ## Présentation du client
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+Monsieur Herbert, professeur particulier d’Allemand résidant en Allemagne propose des cours particuliers d'allemand en ligne dans plusieurs pays. Il dispense des cours d’allemand aux particuliers mais aussi à l’institut Goethe à Yaoundé.
+
+   ## Description du problème
+
+Mr Herbert trouve que l’organisation de ces différentes séances est de plus en plus difficile à gérer; de plus, il aimerait trouver des clients plus facilement pour ses services, faire connaître son background pour ne pas se faire passer pour une arnaque afin de mieux se vendre, pouvoir définir le niveau de ses différents étudiants avant la prise en charge et aussi, il aimerait récolter les avis des personnes qui bénéficient de ses services afin de soutenir prouver son efficacité; de plus il aimerait pouvoir donner des exercices à ces apprenants et pouvoir noter différentes observations concernant chaque étudiant afin d’avoir un état d’avancement.
 
 ## Technologies choisies
 
