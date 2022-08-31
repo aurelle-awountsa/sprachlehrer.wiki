@@ -41,16 +41,7 @@ Il sera donc question qu’on puisse grâce cette application :
 
 
 
-# [Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
+# [Backlog](https://github.com/aurelle-awountsa/sprachlehrer/wiki/Analyse-des-besoins#backlog)
 
-# Conception de l'UI
-
-1. Présentation des principes de conception UI/UX 
-
-[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
-
-2. Design 
-
-[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
 
 
