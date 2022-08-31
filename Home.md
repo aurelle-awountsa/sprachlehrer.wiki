@@ -1,6 +1,8 @@
 
 ## Description du projet
   
+Ce projet Sprachlehrer est une application web qui permet à mon client monsieur Herbert Sobze de gérer son site ainsi que de pouvoir manager son activité.
+Mon client étant professeur d'Allemand, le site lui permettra de gérer les inscriptions des différents apprenants, leur planing et de mettre e ligne son profil afin de mieux se vendre et permettra aux différents apprenant de passer un test de niveau, de prendre un rendez-vous afin de discuter avec le prof de ce qu'il veulent, du niveau qu'ils aimeraient avoir ainsi que de fixer les différentes dates de cours.
 
 ## Technologies choisies
 
