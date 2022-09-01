@@ -1,1 +1,1 @@
-[DESCRIPTION DE L'API](https://de-teacher.netlify.app/)
+[DONCUMENTATION DE L'API](https://de-teacher.netlify.app/)
